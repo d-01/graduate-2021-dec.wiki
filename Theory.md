@@ -17,12 +17,12 @@
 *Audio-Visual Emotion recognition Challenge* (AVEC) -- соревнование по распознаванию эмоции по видео и аудио записи.
 
 *Sign Agreement Metric* (SAGR) -- метрика, альтернатива RMSE, для оценки качества определения valence-arousal предсказаний. Например, если ground-truth (истинное значение) valence равно +0.3 то по метрике RMSE предсказание -0.1 и +0.7 соответствуют одинаковому штрафу, хотя на самом деле предсказание +0.7 гораздо лучше чем -0.1, потому что имеет корректный знак (правильное направление по оси valence). Метрика SAGR штрафует только за несовпадение знака.
-$$
-SAGR = \frac1n \sum_{i=1}^n \delta_{sign}
-$$
+
+![](http://chart.apis.google.com/chart?cht=tx&chl=SAGR=\\frac1n\\sum_{i=1}^n\\delta_{sign})
+
 где
 
-$\delta_{sign} = 1$ если предсказание имеет тот же знак, что и ground-truth, и $=0$ если знаки различны.
+![](http://chart.apis.google.com/chart?cht=tx&chl=\\delta_{sign}) = 1 если предсказание имеет тот же знак, что и ground-truth, и = 0 если знаки различны.
 
 ### Модели описания эмоций
 
