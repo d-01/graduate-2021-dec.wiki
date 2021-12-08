@@ -6,3 +6,4 @@
 
 Welcome to the graduate-2021-dec wiki!
 
+![](images/1.png)
